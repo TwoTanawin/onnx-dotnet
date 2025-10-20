@@ -1,0 +1,8 @@
+[package]
+name = "rust-onnx"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ort = "2.0.0-rc.10"
+ndarray = "0.15"

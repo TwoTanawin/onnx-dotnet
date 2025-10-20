@@ -1,0 +1,7 @@
+numpy
+joblib
+scikit-learn
+onnx
+skl2onnx
+packaging
+onnxruntime

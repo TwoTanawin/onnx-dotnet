@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "qkPw8AqwLCM=",
+  "success": true,
+  "projectFilePath": "E:\\Two\\Machine-Learning\\rust-inf\\SignalPredictorApp\\SignalPredictor\\SignalPredictor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TwoTanawin\\.nuget\\packages\\microsoft.ml.onnxruntime\\1.23.1\\microsoft.ml.onnxruntime.1.23.1.nupkg.sha512",
+    "C:\\Users\\TwoTanawin\\.nuget\\packages\\microsoft.ml.onnxruntime.managed\\1.23.1\\microsoft.ml.onnxruntime.managed.1.23.1.nupkg.sha512",
+    "C:\\Users\\TwoTanawin\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\TwoTanawin\\.nuget\\packages\\system.numerics.tensors\\9.0.0\\system.numerics.tensors.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
