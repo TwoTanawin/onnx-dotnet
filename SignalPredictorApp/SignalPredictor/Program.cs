@@ -1,12 +1,13 @@
 ﻿using System;
 using System.Linq;
 using System.Collections.Generic;
+using System.Threading.Tasks; // for async/await
 using Microsoft.ML.OnnxRuntime;
 using Microsoft.ML.OnnxRuntime.Tensors;
 
 class Program
 {
-    static void Main(string[] args)
+    static async Task Main(string[] args)   // <-- async entry point
     {
         string onnxPath = @"E:\Two\Machine-Learning\rust-inf\py\src\models\signal_predictor.onnx";
 
@@ -18,26 +19,30 @@ class Program
                                            .Select(i => (float)Math.Sin(i * 0.1))
                                            .ToArray();
 
-        float prediction = PredictWithOnnx(session, latestSequence);
+        // Call async prediction
+        float prediction = await PredictWithOnnxAsync(session, latestSequence);
         Console.WriteLine($"Next predicted signal value (ONNX): {prediction}");
     }
 
-    static float PredictWithOnnx(InferenceSession session, float[] latestSequence)
+    static async Task<float> PredictWithOnnxAsync(InferenceSession session, float[] latestSequence)
     {
-        int N = latestSequence.Length;
-        var inputTensor = new DenseTensor<float>(new[] { 1, N });
-        for (int i = 0; i < N; i++)
-            inputTensor[0, i] = latestSequence[i];
-
-        string inputName = session.InputMetadata.Keys.First();
-
-        var inputs = new List<NamedOnnxValue>
+        return await Task.Run(() =>
         {
-            NamedOnnxValue.CreateFromTensor(inputName, inputTensor)
-        };
+            int N = latestSequence.Length;
+            var inputTensor = new DenseTensor<float>(new[] { 1, N });
+            for (int i = 0; i < N; i++)
+                inputTensor[0, i] = latestSequence[i];
 
-        using var results = session.Run(inputs);
-        var resultTensor = results.First().AsEnumerable<float>().ToArray();
-        return resultTensor[0];
+            string inputName = session.InputMetadata.Keys.First();
+
+            var inputs = new List<NamedOnnxValue>
+            {
+                NamedOnnxValue.CreateFromTensor(inputName, inputTensor)
+            };
+
+            using var results = session.Run(inputs);
+            var resultTensor = results.First().AsEnumerable<float>().ToArray();
+            return resultTensor[0];
+        });
     }
 }

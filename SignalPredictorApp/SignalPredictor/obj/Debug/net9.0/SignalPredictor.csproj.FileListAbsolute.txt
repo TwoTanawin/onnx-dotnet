@@ -26,6 +26,7 @@ E:\Two\Machine-Learning\rust-inf\SignalPredictorApp\SignalPredictor\obj\Debug\ne
 E:\Two\Machine-Learning\rust-inf\SignalPredictorApp\SignalPredictor\obj\Debug\net9.0\SignalPredictor.AssemblyInfoInputs.cache
 E:\Two\Machine-Learning\rust-inf\SignalPredictorApp\SignalPredictor\obj\Debug\net9.0\SignalPredictor.AssemblyInfo.cs
 E:\Two\Machine-Learning\rust-inf\SignalPredictorApp\SignalPredictor\obj\Debug\net9.0\SignalPredictor.csproj.CoreCompileInputs.cache
+E:\Two\Machine-Learning\rust-inf\SignalPredictorApp\SignalPredictor\obj\Debug\net9.0\SignalPredictor.sourcelink.json
 E:\Two\Machine-Learning\rust-inf\SignalPredictorApp\SignalPredictor\obj\Debug\net9.0\SignalPr.4FA78391.Up2Date
 E:\Two\Machine-Learning\rust-inf\SignalPredictorApp\SignalPredictor\obj\Debug\net9.0\SignalPredictor.dll
 E:\Two\Machine-Learning\rust-inf\SignalPredictorApp\SignalPredictor\obj\Debug\net9.0\refint\SignalPredictor.dll

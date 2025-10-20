@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SignalPredictor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3760b3330b19b8690ccaa8898b05000953bc4523")]
 [assembly: System.Reflection.AssemblyProductAttribute("SignalPredictor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SignalPredictor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
